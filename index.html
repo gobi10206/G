@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#030817">
+<title>AutoGPT-G Ethos V8.0 | Launch Countdown</title>
+<style>
+:root{--cyan:#19d9ff;--blue:#087bff;--green:#8cff24;--bg:#030817}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;color:#f5fbff;font-family:Inter,Segoe UI,Arial,sans-serif;background:radial-gradient(ellipse at 50% 20%,#092b58 0%,#06152e 38%,#020611 78%);overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.45;background-image:linear-gradient(120deg,transparent 48%,#087bff22 49%,transparent 50%),linear-gradient(60deg,transparent 48%,#19d9ff18 49%,transparent 50%);background-size:90px 90px}
+.wrap{width:min(100%,1050px);margin:auto;padding:34px 20px 26px;position:relative}
+.topline{display:flex;justify-content:center;align-items:center;gap:12px;color:#9cefff;letter-spacing:.24em;text-transform:uppercase;font-size:.76rem;font-weight:700}
+.logo{width:94px;height:94px;margin:24px auto 10px;border-radius:28px;display:grid;place-items:center;font-size:4.1rem;font-weight:900;font-style:italic;color:#ff3c18;text-shadow:0 0 18px #ff3b18,0 0 38px #ff5a19;background:linear-gradient(145deg,#102a52aa,#020817);border:1px solid #1bbdff88;box-shadow:0 0 32px #008dff55,inset 0 0 22px #087bff33}
+h1{text-align:center;font-size:clamp(2.3rem,7vw,5.4rem);line-height:1.02;margin:12px 0 4px;letter-spacing:-.055em;text-shadow:0 0 22px #159dff66}
+.version{text-align:center;color:var(--cyan);font-size:clamp(1.6rem,4vw,2.5rem);font-weight:900;letter-spacing:.13em}
+.tag{text-align:center;color:#c7eaff;font-size:clamp(.95rem,2.5vw,1.2rem);letter-spacing:.18em;margin:13px 0 30px}
+.panel{border:1px solid #16caff;border-radius:22px;padding:24px;background:linear-gradient(135deg,#061b3be8,#020916eF);box-shadow:0 0 28px #008cff55,inset 0 0 28px #087bff16}
+.release{text-align:center;color:#fff;font-size:clamp(1.4rem,4vw,2.4rem);font-weight:900;letter-spacing:.08em}
+.when{display:flex;justify-content:center;flex-wrap:wrap;gap:12px 30px;margin-top:12px;color:#ffe84a;font-size:clamp(1rem,2.8vw,1.45rem);font-weight:800}
+.when span{white-space:nowrap}
+.count-title{text-align:center;margin:34px 0 16px;color:#bdeeff;font-size:1rem;font-weight:800;letter-spacing:.22em}
+.timer{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}
+.unit{padding:22px 8px 18px;text-align:center;border:1px solid #0dbdff;border-radius:18px;background:linear-gradient(180deg,#092b59cc,#030d20);box-shadow:0 0 18px #008cff44,inset 0 0 18px #0a7bff22}
+.num{font-variant-numeric:tabular-nums;font-size:clamp(2.1rem,7vw,4.5rem);font-weight:900;line-height:1;color:#4ce8ff;text-shadow:0 0 18px #00aaff}
+.unit small{display:block;margin-top:10px;color:#d8f4ff;letter-spacing:.13em;font-weight:700;font-size:.78rem}
+.status{text-align:center;margin:26px 0 0;color:#a9f4ff;font-size:1.05rem}
+.status strong{color:var(--green)}
+.footer{text-align:center;margin:36px 0 8px}
+.footer .present{color:var(--cyan);font-weight:900;letter-spacing:.16em;font-size:.9rem}
+.footer .name{font-size:clamp(1.4rem,4vw,2rem);font-weight:850;margin-top:7px}
+.links{margin-top:15px;color:#9eb8d6;font-size:.9rem;letter-spacing:.04em}
+.pulse{display:inline-block;width:9px;height:9px;background:var(--green);border-radius:50%;margin-right:8px;box-shadow:0 0 12px var(--green);animation:pulse 1.4s infinite}
+@keyframes pulse{50%{opacity:.35;transform:scale(.75)}}
+@media(max-width:560px){.wrap{padding:24px 14px}.panel{padding:18px 12px}.timer{gap:7px}.unit{padding:17px 4px 14px;border-radius:13px}.unit small{font-size:.62rem;letter-spacing:.07em}.logo{width:78px;height:78px;font-size:3.4rem}.tag{letter-spacing:.1em}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <div class="topline"><span class="pulse"></span> The next evolution of AI</div>
+  <div class="logo" aria-label="Pegasus G logo">G</div>
+  <h1>AutoGPT-G Ethos</h1>
+  <div class="version">VERSION 8.0</div>
+  <div class="tag">SMARTER AI. POWERFUL ASSISTANCE.</div>
+  <section class="panel" aria-label="Project launch countdown">
+    <div class="release">PROJECT RELEASE</div>
+    <div class="when"><span>01 JANUARY 2027</span><span>7:00 PM IST</span></div>
+    <div class="count-title">LAUNCH COUNTDOWN</div>
+    <div class="timer" role="timer" aria-live="off">
+      <div class="unit"><div class="num" id="days">--</div><small>DAYS</small></div>
+      <div class="unit"><div class="num" id="hours">--</div><small>HOURS</small></div>
+      <div class="unit"><div class="num" id="minutes">--</div><small>MINUTES</small></div>
+      <div class="unit"><div class="num" id="seconds">--</div><small>SECONDS</small></div>
+    </div>
+    <div class="status" id="message">Preparing for launch…</div>
+  </section>
+  <footer class="footer">
+    <div class="present">PRESENTED BY</div>
+    <div class="name">Gobinath Parameswaran</div>
+    <div class="links">GitHub · Pegasus-Social_networks · #GOBINATH_P</div>
+  </footer>
+</main>
+<script>
+(() => {
+  // India Standard Time is UTC+05:30. This fixed UTC timestamp is 1 Jan 2027, 7:00 PM IST.
+  const launch = Date.UTC(2027, 0, 1, 13, 30, 0);
+  const ids = ["days", "hours", "minutes", "seconds"];
+  const pad = n => String(n).padStart(2, "0");
+  function update() {
+    let remaining = launch - Date.now();
+    if (remaining <= 0) {
+      ids.forEach(id => document.getElementById(id).textContent = "00");
+      document.getElementById("message").innerHTML = "<strong>WE ARE LIVE!</strong> AutoGPT-G Ethos V8.0 launch time has arrived.";
+      return;
+    }
+    const days = Math.floor(remaining / 86400000); remaining %= 86400000;
+    const hours = Math.floor(remaining / 3600000); remaining %= 3600000;
+    const minutes = Math.floor(remaining / 60000); remaining %= 60000;
+    const seconds = Math.floor(remaining / 1000);
+    [days, hours, minutes, seconds].forEach((v, i) => document.getElementById(ids[i]).textContent = pad(v));
+    document.getElementById("message").textContent = "Countdown is live — see you at launch!";
+    window.setTimeout(update, 250);
+  }
+  update();
+})();
+</script>
+</body>
+</html>
